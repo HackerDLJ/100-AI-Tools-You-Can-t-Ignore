@@ -82,7 +82,8 @@ Whether you're a developer, content creator, marketer, student, or entrepreneur,
 34. **[Descript.com](https://www.descript.com)** – podcast editing (text-based editing for podcasts with AI overdub).
 35. **[Zubtitle.com](https://zubtitle.com)** – captions for video (automatic captioning and subtitle tools).
 
-## 🎵 Audio & Music Generation
+36. **[ToHD](https://tohd.video/)** – free AI video upscaler (upscales 360p and 480p clips to 720p or 1080p in your browser on WebGPU with no upload, no signup, and no watermark).
+37. ## 🎵 Audio & Music Generation
 
 36. **[Soundraw.io](https://soundraw.io)** – instant music (AI music generator for custom royalty-free tracks).
 37. **[Suno.com](https://suno.com)** – AI music generation (creates full songs with lyrics and vocals from text).
