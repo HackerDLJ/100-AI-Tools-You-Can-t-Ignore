@@ -45,6 +45,7 @@ Whether you're a developer, content creator, marketer, student, or entrepreneur,
 3. **[Perplexity.ai](https://www.perplexity.ai)** – research with sources (AI search engine that provides accurate answers with real-time citations).
 4. **[Grok.com](https://grok.com)** – personal AI assistant (helpful, truthful, and maximally curious AI built by xAI).
 5. **[Perplexity.ai](https://www.perplexity.ai)** – advanced AI chatbot (conversational search and research assistant with sources).
+6. **[ReMynd](https://remyndai.com)** – Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## 🖼️ Image Generation & Design
 
